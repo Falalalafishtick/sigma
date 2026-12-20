@@ -1,0 +1,11 @@
+# RankedSMP Swords settings. Chances are percentages (0-100).
+dash:
+  cooldown-seconds: 45
+  horizontal-power: 1.65
+  vertical-power: 0.25
+strike:
+  lightning-chance: 15
+  bonus-damage: 3.0
+lifestealer:
+  heal-chance: 20
+  heal-amount: 4.0 # 4 health = 2 hearts

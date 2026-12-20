@@ -1,0 +1,16 @@
+name: RankedSMP
+version: 1.0.0
+main: com.rankedsmp.plugin.RankedSMPPlugin
+api-version: '1.21.11'
+author: RankedSMP
+description: Three custom netherite swords with unique abilities and a matching resource pack.
+commands:
+  rankedsmp:
+    description: Give and manage the RankedSMP swords.
+    usage: /rankedsmp give <player> <dash|strike|lifestealer>
+    aliases: [rsmp]
+    permission: rankedsmp.admin
+permissions:
+  rankedsmp.admin:
+    description: Allows giving RankedSMP swords and reloading the plugin.
+    default: op
